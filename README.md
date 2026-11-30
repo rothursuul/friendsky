@@ -2,7 +2,7 @@
 
 Private Gruppen, Events und verschlüsselter Chat auf dem AT Protocol, dem offenen Netzwerk hinter Bluesky.
 
-Friendsky ist in der Konzeptphase. Es gibt einen klickbaren Design-Prototyp für iOS und eine Architektur.
+Friendsky ist in der Konzeptphase.
 
 ## Was wir bauen
 
